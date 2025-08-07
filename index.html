@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="sleep-time-clock-icon-countdown-future-day-night-vector-32601288.jpg" >
+</head>
+<body>
+    <div>
+        <div class="top">
+            <h1>skillcraft-ToDoList</h1>
+            <h1 style="padding-right: 50px;" class="num-of-tasks">No.Of.Tasks : 0</h1>
+        </div>
+        <div class="container">
+            <div></div>
+        </div>
+    </div>
+    <div class="backgrd"></div>
+    <div class="popup">
+        <input type="text" placeholder="Enter the event" id="inone"><br>
+        <input type="date" id="date"><br>
+        <input type="time" id="time"><br>
+        <div>
+        <button class="popbtn"  id="popadd"  style="width: 23%;" onclick="adder()">ADD</button>
+        <button class="popbtn" style="width: 40%;" onclick="canceler()">CANCLE</button>
+        </div>
+    </div>
+    <button class="adder" onclick="popupu()">+</button>
+    <div class="taskscontainer">
+        <div class="tasks">
+            <h1>Example:</h1>
+            <h3 class="todoone">morning workout</h3>
+            <h4 class="todotwo">04-08-2025</h4>
+            <h4 class="todothree">06:30</h4>
+            <div>
+            <button class="threebtns completed" onclick="complete(event)">Completed</button>
+            <button id="edit" class="threebtns" onclick="edit(event)">Edit</button>
+            <button id="delete" class="threebtns" onclick="del(event)">Delete</button>
+        </div>
+            
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
